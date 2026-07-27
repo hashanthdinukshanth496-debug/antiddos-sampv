@@ -1,0 +1,44 @@
+# Build directories
+build/
+build-*/
+cmake-build-*/
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CMakeUserPresets.json
+compile_commands.json
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+*.log
+*.tmp
+
+# Backup files
+*.bak
+*.backup
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Project specific
+antiddos-samp.so
+antiddos-samp.dll

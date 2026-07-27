@@ -1,0 +1,10 @@
+LIBRARY	"antiddos-samp"
+EXPORTS
+	Supports
+	Load
+	Unload
+	ProcessTick
+	OnGameModeInit
+    OnIncomingConnection
+    OnPlayerConnect
+    OnPlayerDisconnect
