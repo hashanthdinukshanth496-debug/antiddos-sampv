@@ -83,6 +83,7 @@ You can also build natively using MSVC or MinGW-w64 on Windows.
 
 1. Copy the compiled plugin to your server's `plugins/` directory
 2. Add to your `server.cfg`:
+
    ```
    plugins antiddos-samp
    ```
