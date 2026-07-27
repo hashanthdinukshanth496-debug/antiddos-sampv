@@ -1,4 +1,10 @@
-# AntiDDos-SA-MP
+# AntiDDos-SA-MP ![](https://img.shields.io/badge/version-1.0.0-white.svg)
+
+[![SA-MP 0.3z-R4](https://img.shields.io/badge/SA--MP-0.3z--R4-yellow.svg)](https://www.sa-mp.com/)
+[![License](https://img.shields.io/badge/license-MIT-red.svg)](https://github.com/inject3r/antiddos-samp/blob/main/LICENSE)
+[![GitHub](https://img.shields.io/badge/github-inject3r/antiddos--samp-blue.svg)](https://github.com/inject3r/antiddos-samp)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey.svg)](https://github.com/inject3r/antiddos-samp)
+[![C++](https://img.shields.io/badge/C++-11%2F14%2F17-blue.svg)](https://isocpp.org/)
 
 SA-MP server plugin providing protection against IP spoofing and server-full flooding attacks.
 
