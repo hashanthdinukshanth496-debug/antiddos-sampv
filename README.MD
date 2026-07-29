@@ -1,5 +1,7 @@
 # AntiDDos-SA-MP ![](https://img.shields.io/badge/version-1.0.0-white.svg)
 
+![AntiDDos SA-MP Banner](https://raw.githubusercontent.com/inject3r/antiddos-samp/master/banner.jpg)
+
 [![SA-MP 0.3z-R4](https://img.shields.io/badge/SA--MP-0.3z--R4-yellow.svg)](https://www.sa-mp.com/)
 [![License](https://img.shields.io/badge/license-MIT-red.svg)](https://github.com/inject3r/antiddos-samp/blob/main/LICENSE)
 [![GitHub](https://img.shields.io/badge/github-inject3r/antiddos--samp-blue.svg)](https://github.com/inject3r/antiddos-samp)
