@@ -29,7 +29,7 @@ SA-MP server plugin providing protection against IP spoofing and server-full flo
 
 ```
 antiddos-samp/
-├── amx/, amxplugin.cpp, plugincommon.h, plugin.h     <- SA-MP SDK
+├── amxplugin.cpp, plugincommon.h, plugin.h     <- SA-MP SDK
 │   sampgdk.c, sampgdk.h, main.def
 ├── CMakeLists.txt                                    <- Build configuration
 ├── cmake/mingw-w64-i686.cmake                        <- Cross-compile toolchain
